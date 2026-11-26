@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+
+    <style>
+    
+    h1{
+        color: red;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 20px;
+        text-shadow: 3px solid blue;
+    }
+
+    .button{
+        color: blue;
+    }
+    </style>
+</head>
+<body>
+    <h1>JavaScript String Methods</h1>
+<p>Replace "Microsoft" with "W3Schools" in the paragraph below:</p>
+
+<p id="demo"></p>
+
+<script>
+// Constructor Function for Person objects
+function Person(first, last, age, eye) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = eye;
+}
+
+// Create a Person object
+const myFather = new Person("John", "Doe", 50, "blue");
+
+// Display age
+document.getElementById("demo").innerHTML =
+"My father is " + myFather.age + "."; 
+</script>
+<br><br>
+
+
+<p id="demo"></p>
+
+<script>
+
+// Constructor function for Person objects
+function Present(first, last, age, eye) {
+  this.firstName = first;
+  this.lastName = last;
+  this.age = age;
+  this.eyeColor = eye;
+}
+
+// Create two Person objects
+const myfather = new Present("John", "Doe", 50, "blue");
+const myMother = new Present("Sally", "Rally", 48, "green");
+
+// Display age
+document.getElementById("demo").innerHTML =
+"My father is " + myfather.age +  "<br>" + " My mother is "  + myMother.age + "."  ; 
+
+</script>
+
+<br> <br>
+
+<p id="poj"></p>
+
+<script>
+
+    function People(first, last, age, nail){
+        this.firstName = first;
+        this.lastName = last;
+        this.age = age;
+        this.nailColor = nail;
+        }
+
+
+        const myGrandfather = new People("Gopalbhai", "Patel", 60, "Black");
+         const myGrandMother = new People("Rupali", "Patel", 50, "Blue");
+          const mySister = new People("Teena", "Goswami", 28, "Pink");
+           const myCousin = new People("Devanshu", "Modil", 38, "Green");
+            const myUncle = new People("Prashant", "Dudhwala", 53, "Yellow");
+             const myAunt = new People("Dimple", "Dudhwala", 49, "Purple");
+
+
+             document.getElementById("poj").innerHTML = "My Grandfather name is " + myGrandfather.firstName + " and he is " + myGrandfather.age + "Old" + "<br>" + "<br>" + "My GrandMoother love " + myGrandMother.nailColor + "Color Nailcolor" + "<br>"  + "<br>" + "My Sister's age is " + mySister.age + "<br>" + "<br>" + "My Cousin's Lastname is " + myCousin.lastName + "<br>" + "<br>" +"My Uncle's FirstNmae is" + myUncle.firstName + "<br>"+  "<br>" + "My Aunts Favourite nailcolor is" + myAunt.nailColor + "<br>" +"<br>" ;
+</script>
+<br> <br>
+
+<h3>JavaScript Dates</h3>
+<h1>Using new Date()</h1>
+<p>Create a new date object with the current date and time:</p>
+
+<p id="moj"></p>
+
+<script>
+
+const d = new Date(2004, 8, 28, 3, 23, 0, 0);
+document.getElementById("moj").innerHTML = d;
+</script>
+
+
+<h1>The Biggest Whale</h1>
+
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Iusto, ducimus? Minus rem atque nihil nobis sunt quibusdam natus laborum mollitia explicabo nesciunt, pariatur quidem, deleniti, quod qui voluptatum voluptatem excepturi.
+</p>
+
+<p id="roj"></p>
+
+<script>
+/*let text6="Hi my name is Jay. I love Animals";
+text = text6.replaceAll("Jay", "Dhruv");
+text = text6.replaceAll("Animals", "Birds");
+
+let text0=text6.toLocaleUpperCase();
+
+document.getElementById("roj").innerHTML= text;*/
+
+/*let text="J,A,Y";
+const myArray = text.split(",");
+document.getElementById("roj").innerHTML= myArray[0];*/People
+
+/*let text="D, O, C, U, M, E, N, T";
+const myArray=text.split(",");
+    document.getElementById("roj").innerHTML=myArray[5];*/
+
+    let text="The main is flowing in a rain with pain";
+    document.getElementById("roj").innerHTML=text.includes('with', 6);
+</script>
+
+
+
+</script>
+</body>
+</html>
